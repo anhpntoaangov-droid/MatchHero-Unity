@@ -1,0 +1,15 @@
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\bin\Release\net9.0\CompileCheck.exe
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\bin\Release\net9.0\CompileCheck.deps.json
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\bin\Release\net9.0\CompileCheck.runtimeconfig.json
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\bin\Release\net9.0\CompileCheck.dll
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\bin\Release\net9.0\CompileCheck.pdb
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\CompileCheck.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\CompileCheck.AssemblyInfoInputs.cache
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\CompileCheck.AssemblyInfo.cs
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\CompileCheck.csproj.CoreCompileInputs.cache
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\CompileCheck.sourcelink.json
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\CompileCheck.dll
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\refint\CompileCheck.dll
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\CompileCheck.pdb
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\CompileCheck.genruntimeconfig.cache
+D:\Projects\loan-12-su-quan\MatchHero-Unity\Tools\CompileCheck\obj\Release\net9.0\ref\CompileCheck.dll
